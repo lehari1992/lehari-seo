@@ -1,0 +1,4 @@
+interface:
+  display_name: "Honest Link Outreach"
+  short_description: "Build relationship-specific link outreach drafts for relevant"
+  default_prompt: "Use $honest-link-outreach to review my target and produce a curated prospect table and send-ready drafts for approval."

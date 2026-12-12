@@ -1,0 +1,4 @@
+interface:
+  display_name: "Domain Migration"
+  short_description: "Prepare and verify a domain, subdomain, or route migration with"
+  default_prompt: "Use $domain-migration to review my target and produce a one-to-one redirect map, verification report, and cutover checklist."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkDR"
+  short_description: "Evaluate a LinkDR link-building proposal or use configured"
+  default_prompt: "Use $linkdr to review my target and produce a costed options memo, campaign draft, or authorized GSC analysis."

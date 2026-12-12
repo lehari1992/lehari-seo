@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Coverage"
+  short_description: "Turn question or AI-prompt coverage gaps into a deduplicated"
+  default_prompt: "Use $content-coverage to review my target and produce a mapped content plan and approval-ready brief."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO localization"
+  short_description: "Plan and verify multilingual site changes"
+  default_prompt: "Use $seo-localization to review the new language routes and hreflang."

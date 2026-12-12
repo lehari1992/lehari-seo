@@ -1,0 +1,4 @@
+interface:
+  display_name: "Awesome Tools"
+  short_description: "Prepare and validate an Awesome Tools directory listing using"
+  default_prompt: "Use $awesome-tools to review my target and produce a checked listing payload or an approved submission result."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Diff Marketing"
+  short_description: "Turn shipped commits or pull requests into accurate"
+  default_prompt: "Use $diff-marketing to review my target and produce draft release notes, posts, emails, and edit-ready content ideas."

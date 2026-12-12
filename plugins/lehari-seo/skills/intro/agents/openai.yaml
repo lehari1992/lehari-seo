@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intro"
+  short_description: "Write a concise blog intro that matches the likely reader intent"
+  default_prompt: "Use $intro to review my target and produce an intro with optional alternatives and a quick intent check."

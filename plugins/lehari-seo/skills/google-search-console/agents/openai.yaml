@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Search Console"
+  short_description: "Use Search Console or an export to find striking-distance pages"
+  default_prompt: "Use $google-search-console to review my target and produce a ranked opportunity list or indexability diagnosis with evidence."

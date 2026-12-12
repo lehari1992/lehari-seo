@@ -1,0 +1,4 @@
+interface:
+  display_name: "On Page"
+  short_description: "Audit a target page's indexability, metadata, headings"
+  default_prompt: "Use $on-page to review my target and produce a prioritized audit or tested page diff."

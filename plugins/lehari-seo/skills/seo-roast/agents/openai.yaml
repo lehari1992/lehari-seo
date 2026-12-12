@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seo Roast"
+  short_description: "Triage high-impact technical, content, and conversion issues"
+  default_prompt: "Use $seo-roast to review my target and produce a severity-ordered roadmap, evidence and focused fixes."

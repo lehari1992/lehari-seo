@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ahrefs Research"
+  short_description: "Use supplied or authorized Ahrefs data to find competitor gaps"
+  default_prompt: "Use $ahrefs-research to review my target and produce a competitor gap map, link shortlist, or content specs."

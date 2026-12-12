@@ -1,0 +1,4 @@
+interface:
+  display_name: "Understand Customers"
+  short_description: "Turn customer interviews, sales notes, reviews, and search"
+  default_prompt: "Use $understand-customers to review my target and produce a sourced buyer brief and interview questions."

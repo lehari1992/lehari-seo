@@ -1,0 +1,4 @@
+interface:
+  display_name: "LeHari SEO"
+  short_description: "SEO audits and growth workflows for Codex"
+  default_prompt: "Use $lehari-seo to prioritize improvements to this website."

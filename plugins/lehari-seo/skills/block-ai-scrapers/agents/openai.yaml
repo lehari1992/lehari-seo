@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Crawler Access"
+  short_description: "Configure bot access on a site you control, keeping search"
+  default_prompt: "Use $block-ai-scrapers to review my target and produce a scoped access policy, config diff, and staging verification."

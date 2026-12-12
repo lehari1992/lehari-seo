@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Serp"
+  short_description: "Find relevant Reddit threads surfaced in search and draft"
+  default_prompt: "Use $reddit-serp to review my target and produce a ranked opportunity queue and individual draft replies."

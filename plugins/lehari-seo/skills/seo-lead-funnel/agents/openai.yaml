@@ -1,0 +1,4 @@
+interface:
+  display_name: "Organic search lead funnel"
+  short_description: "Turn search visits into measurable leads"
+  default_prompt: "Use $seo-lead-funnel to map the next action and event tracking for this page."

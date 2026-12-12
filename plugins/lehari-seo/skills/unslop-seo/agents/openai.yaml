@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop Seo"
+  short_description: "Edit generic SEO copy into specific, evidence-led, answer-first"
+  default_prompt: "Use $unslop-seo to review my target and produce edited pages and an evidence-gap list."

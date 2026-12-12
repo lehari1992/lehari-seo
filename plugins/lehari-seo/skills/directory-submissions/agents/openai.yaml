@@ -1,0 +1,4 @@
+interface:
+  display_name: "Directory Submissions"
+  short_description: "Prepare an eligibility-checked launch and directory submission"
+  default_prompt: "Use $directory-submissions to review my target and produce a product manifest, ranked destinations, and submission tracker."

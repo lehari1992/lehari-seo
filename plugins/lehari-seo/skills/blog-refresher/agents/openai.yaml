@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blog Refresher"
+  short_description: "Refresh a stale or declining article using search intent, page"
+  default_prompt: "Use $blog-refresher to review my target and produce a refresh brief or revised draft with a measurement baseline."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seo Blog Images"
+  short_description: "Plan and produce blog artwork, OG covers, and evidence images"
+  default_prompt: "Use $seo-blog-images to review my target and produce a visual plan, optimized assets, and page diffs."

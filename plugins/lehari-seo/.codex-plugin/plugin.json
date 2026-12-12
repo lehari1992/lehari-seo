@@ -1,0 +1,37 @@
+{
+  "name": "lehari-seo",
+  "version": "1.0.0",
+  "description": "Evidence-led SEO, content, and conversion workflows for Codex.",
+  "author": {
+    "name": "Haris Memić (LeHari)",
+    "url": "https://github.com/lehari1992"
+  },
+  "homepage": "https://github.com/lehari1992/lehari-seo",
+  "repository": "https://github.com/lehari1992/lehari-seo",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "codex",
+    "codex-plugin",
+    "agent-skills",
+    "search-console",
+    "content-marketing",
+    "technical-seo",
+    "keyword-research",
+    "geo"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "LeHari SEO",
+    "shortDescription": "SEO, content and conversion for Codex",
+    "longDescription": "36 skills covering technical audits, search research, content production, outreach drafts, and search-to-lead conversion.",
+    "developerName": "Haris Memić (LeHari)",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/lehari1992/lehari-seo",
+    "defaultPrompt": [
+      "Use $lehari-seo to audit this repository and propose the highest-impact SEO fix.",
+      "Use $seo-offer-fit to compare the search intent and offer on this landing page.",
+      "Use $google-search-console to find opportunities in this Search Console export."
+    ]
+  }
+}

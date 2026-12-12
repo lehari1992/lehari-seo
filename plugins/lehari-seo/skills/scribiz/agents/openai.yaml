@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scribiz"
+  short_description: "Extract a transcript, visible text, chapters, or subtitle files"
+  default_prompt: "Use $scribiz to review my target and produce a time-coded transcript, subtitle file, or content brief."

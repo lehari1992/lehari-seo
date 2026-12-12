@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Autopilot"
+  short_description: "Run one review cycle of an SEO maintenance workflow, track prior"
+  default_prompt: "Use $seo-autopilot to review my target and produce a dated status note, prioritized work and optional scoped diffs."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Syndication and PR"
+  short_description: "Draft earned-media and syndication assets for third-party sites"
+  default_prompt: "Use $parasite-and-pr to review my target and produce a publish-ready distribution bundle, outreach drafts and channel checklist."

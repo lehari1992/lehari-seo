@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vs And Alternatives"
+  short_description: "Build evidence-led competitor comparisons and alternatives pages"
+  default_prompt: "Use $vs-and-alternatives to review my target and produce an honest comparison draft, source table and internal-link plan."

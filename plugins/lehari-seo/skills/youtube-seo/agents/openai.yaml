@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube SEO"
+  short_description: "Turn a transcript or demonstration into a YouTube search package"
+  default_prompt: "Use $youtube-seo to review my target and produce a YouTube publishing draft, social copy, and a validated embed plan."

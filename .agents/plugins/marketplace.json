@@ -1,0 +1,20 @@
+{
+  "name": "lehari-tools",
+  "interface": {
+    "displayName": "LeHari Tools"
+  },
+  "plugins": [
+    {
+      "name": "lehari-seo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/lehari-seo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

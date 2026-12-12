@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI SEO Tracker"
+  short_description: "Connect an authorized AI SEO Tracker project or interpret its"
+  default_prompt: "Use $aiseotracker to review my target and produce a project snapshot and a clear next action."

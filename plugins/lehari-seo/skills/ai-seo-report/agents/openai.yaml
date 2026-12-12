@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI SEO Report"
+  short_description: "Turn AI visibility tracking results into a sourced report on"
+  default_prompt: "Use $ai-seo-report to review my target and produce a dated visibility brief with prompt-level evidence."

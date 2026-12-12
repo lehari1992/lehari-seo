@@ -1,0 +1,4 @@
+interface:
+  display_name: "Internal Linking"
+  short_description: "Find orphaned and weakly linked pages, then add contextual links"
+  default_prompt: "Use $internal-linking to review my target and produce a link map, relevant diffs, and verified target routes."

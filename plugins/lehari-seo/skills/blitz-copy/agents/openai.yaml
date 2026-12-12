@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blitz Copy"
+  short_description: "Rewrite hooks, hero copy, outreach drafts, or SERP titles around"
+  default_prompt: "Use $blitz-copy to review my target and produce copy alternatives with rationale and proof requirements."

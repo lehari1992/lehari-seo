@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seo Title Optimization"
+  short_description: "Rewrite title tags and align titles and H1s for a page or a"
+  default_prompt: "Use $seo-title-optimization to review my target and produce a before/after title matrix or tested template edits."

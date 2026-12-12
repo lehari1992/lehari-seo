@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proof Kb"
+  short_description: "Build first-party proof cards and update factual claims"
+  default_prompt: "Use $proof-kb to review my target and produce an evidence knowledge base and traceable content updates."

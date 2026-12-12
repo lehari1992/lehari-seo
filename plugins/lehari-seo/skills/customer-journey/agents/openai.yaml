@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customer Journey"
+  short_description: "Map demand and buyer questions across awareness stages, Google"
+  default_prompt: "Use $customer-journey to review my target and produce a journey map with content gaps and suggested next steps."

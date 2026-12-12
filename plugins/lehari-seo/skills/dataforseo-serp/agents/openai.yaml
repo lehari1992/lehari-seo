@@ -1,0 +1,4 @@
+interface:
+  display_name: "DataForSEO SERP"
+  short_description: "Cluster keywords and analyze search results, CPC, or AI"
+  default_prompt: "Use $dataforseo-serp to review my target and produce keyword clusters, citation sources, or a SERP-based opportunity map."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Search-to-offer fit"
+  short_description: "Match a commercial page to buyer intent"
+  default_prompt: "Use $seo-offer-fit to audit this page against the queries that bring people here."

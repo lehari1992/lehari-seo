@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blitz Seo"
+  short_description: "Plan or perform a bounded 30-day SEO sprint for one commercial"
+  default_prompt: "Use $blitz-seo to review my target and produce a page-specific 30-day plan, measurement setup, and scoped fixes."
