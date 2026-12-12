@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local and Maps SEO"
+  short_description: "Audit location pages and Maps visibility"
+  default_prompt: "Use $seo-local-search to review my project and deliver a location-specific local search audit and priority actions."

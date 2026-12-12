@@ -1,12 +1,12 @@
 # LeHari SEO
 
-**36 SEO, content, and conversion workflows in one Codex plugin.**
+**46 SEO, content, and conversion workflows in one Codex plugin, with six specialist review roles.**
 
 I’m Haris Memić (LeHari), an architect and founder based in Shenzhen. I built this Codex edition for site work that ends in a decision I can act on. Give it a website and a repository, a Search Console export, or a page that attracts the wrong leads. It can turn that input into a prioritized fix, a reviewable draft, or a small experiment that connects search traffic to a real action.
 
-LeHari SEO packages 32 workflows adapted from Ilias Ism’s MIT-licensed [seo-skills](https://github.com/Illyism/seo-skills) with four original LeHari workflows. Provider-free workflows run with supplied inputs and ordinary Codex tools. Some specialized reports use optional search, analytics, or media providers.
+LeHari SEO packages 32 workflows adapted from Ilias Ism’s MIT-licensed [seo-skills](https://github.com/Illyism/seo-skills) with LeHari conversion and localization workflows plus ten additions inspired by Claude SEO. Provider-free workflows run with supplied inputs and ordinary Codex tools. Some specialized reports use optional search, analytics, or media providers.
 
-[Install](#install) · [Try it](#try-it) · [All 36 skills](#all-36-skills) · [Data and providers](docs/data-sources.md) · [Upstream review](docs/upstream-review.md)
+[Install](#install) · [Try it](#try-it) · [All 46 skills](#all-46-skills) · [Data and providers](docs/data-sources.md) · [Upstream review](docs/upstream-review.md) · [Claude SEO comparison](docs/claude-seo-review.md)
 
 ## Install
 
@@ -35,6 +35,10 @@ codex plugin add lehari-seo@lehari-tools
 
 In ChatGPT desktop for Codex, look for **LeHari SEO** under the **LeHari Tools** marketplace after adding the source. For a repo-scoped setup open this folder as a project. Its repo marketplace and Codex config enable the plugin for that project. [Codex plugin packaging and local marketplace docs](https://developers.openai.com/plugins/build/plugins)
 
+### Update an existing installation
+
+`codex plugin marketplace upgrade lehari-tools` refreshes the GitHub marketplace. Run `codex plugin add lehari-seo@lehari-tools` to install the new version and check the installed version with `codex plugin list --marketplace lehari-tools`. Start a new conversation after updating.
+
 ## Try it
 
 ### Audit a real site
@@ -53,7 +57,13 @@ In ChatGPT desktop for Codex, look for **LeHari SEO** under the **LeHari Tools**
 
 > Use $seo-localization on the English and Chinese versions of these five routes. Produce a locale matrix, check the rendered canonical and hreflang, and explain what you would verify on staging.
 
-## All 36 skills
+### Run a full audit or check a release
+
+> Use $seo-site-audit to check our templates using the rendered HTML, public sitemap and performance export. Keep confirmed defects separate from untested checks. Show me what to fix first and how to verify it.
+
+> Use $seo-drift on these before-and-after captures from our release. Flag changed HTTP, robots, canonical, hreflang, and schema signals first.
+
+## All 46 skills
 
 ### Technical SEO, search research, and distribution
 
@@ -116,6 +126,27 @@ In ChatGPT desktop for Codex, look for **LeHari SEO** under the **LeHari Tools**
 | [`seo-lead-funnel`](plugins/lehari-seo/skills/seo-lead-funnel/SKILL.md) | Build the next action from a search landing page and check lead quality. | A funnel brief, CTA, measurement plan and sample metrics. |
 | [`seo-localization`](plugins/lehari-seo/skills/seo-localization/SKILL.md) | Localize search intent and verify multilingual routes and conversion paths. | A locale matrix, prioritized briefs and validation evidence. |
 
+### Site audit, commerce, and monitoring
+
+| Skill | Use it for | Output |
+| --- | --- | --- |
+| [`seo-site-audit`](plugins/lehari-seo/skills/seo-site-audit/SKILL.md) | Audit a website across crawlability, content, schema, performance, and discovery. Use for a multi-page or multi-template site audit, shared report, or specialist SEO review. | A prioritized site audit with coverage, verified findings, and a validation plan. |
+| [`seo-structured-data`](plugins/lehari-seo/skills/seo-structured-data/SKILL.md) | Inspect or generate truthful JSON-LD and validate Schema.org and search-feature requirements. Use for schema, structured data, rich results, JSON-LD, entities, products, articles, or breadcrumbs. | A schema findings table and verified patch or template recommendations. |
+| [`seo-sitemap-audit`](plugins/lehari-seo/skills/seo-sitemap-audit/SKILL.md) | Audit or generate XML sitemaps for an authorized site. Use for sitemap indexes, coverage, lastmod, canonical inventory, news or image sitemaps, and stale or excluded sitemap URLs. | A coverage and mismatch report, or tested sitemap generator changes. |
+| [`seo-performance`](plugins/lehari-seo/skills/seo-performance/SKILL.md) | Analyze slow or unstable pages with Core Web Vitals, Lighthouse, CrUX, or other authorized performance evidence. Use for LCP, INP, CLS, mobile performance, and template-level regressions. | A measured performance diagnosis and a small verification plan. |
+| [`seo-local-search`](plugins/lehari-seo/skills/seo-local-search/SKILL.md) | Audit local search, Google Business Profile signals, location pages, and Maps evidence. Use for a local service business, storefront, reviews, business listings, or geography-dependent ranking. | A location-specific local search audit and priority actions. |
+| [`seo-commerce`](plugins/lehari-seo/skills/seo-commerce/SKILL.md) | Audit product, category and variant discovery across e-commerce sites. Use for Shopify SEO, product schema, Merchant Center alignment, out-of-stock routes, and faceted catalog navigation. | A product and collection audit with a validated set of fixes. |
+| [`seo-drift`](plugins/lehari-seo/skills/seo-drift/SKILL.md) | Compare SEO-critical properties before and after a release or migration. Use for canonical, robots, hreflang, title, headings or schema drift and regression baselines. | A comparable before-and-after evidence report with rollback checks. |
+| [`seo-agent-readiness`](plugins/lehari-seo/skills/seo-agent-readiness/SKILL.md) | Review accessibility and machine-readable actions for agentic browsing. Use for WebMCP, agent-friendly forms, Lighthouse Agentic Browsing, or llms.txt discovery and content access. | An evidence table for browsing, form, and experimental tool readiness. |
+| [`seo-programmatic`](plugins/lehari-seo/skills/seo-programmatic/SKILL.md) | Plan a maintainable programmatic SEO template or evaluate generated pages before indexing. Use for large route sets, location pages, product templates, and scaled content quality gates. | A dataset-to-template plan with a controlled pilot and measurable quality gates. |
+| [`seo-content-brief`](plugins/lehari-seo/skills/seo-content-brief/SKILL.md) | Build a single page or article brief from search intent, existing URLs, customer questions, and approved evidence. Use for editorial briefs and review before drafting. | A brief with a page purpose, outline, source plan, and acceptance criteria. |
+
+## Specialist review roles
+
+The site audit skill includes [portable briefs](plugins/lehari-seo/skills/seo-site-audit/references/audit-reviews.md) for technical, content, schema, performance, local/commerce, and browser-agent readiness reviews. Run the relevant reviews sequentially or request parallel review in a Codex environment that supports it.
+
+The [native project profiles](.codex/agents/) are optional named Codex subagents. Open the repo as a trusted project to use its profiles there. To use the names across projects, copy just the six TOML files into your Codex `agents/` directory. Review roles in the plugin are available through `$seo-site-audit` without this extra setup. [Codex custom agent configuration](https://learn.chatgpt.com/docs/agent-configuration/subagents)
+
 ## Local helpers
 
 The helpers run from the target project with ordinary local tools. Refer to the full plugin path when the source package is elsewhere. Use approved staging or live origins for the redirect check.
@@ -129,20 +160,29 @@ python3 "$TOOLS/google-search-console/scripts/seo-opportunities.py" \
 SITE=https://example.com node "$TOOLS/internal-linking/scripts/internal-link-graph.mjs"
 
 bash "$TOOLS/domain-migration/scripts/verify-redirects.sh" seo/redirect-map.csv
+
+python3 "$TOOLS/seo-site-audit/scripts/page-signals.py" inspect \
+  /path/to/rendered.html --url https://example.com/service --status 200
+
+python3 "$TOOLS/seo-site-audit/scripts/page-signals.py" compare before.json after.json
 ```
 
 Search Console opportunity estimates are scenarios. Use an authorized CSV with query and page in the same data rows and a single comparable time, device, and market slice. The example CSV is synthetic. The graph script works with common filesystem routes and literal links. Compare its output with the built site for custom router rules.
 
 ## Verification
 
+Run the automated checks with Python 3.11+. Node.js and Bash are used for the relevant helper tests.
+
 ```bash
 python3 -B -m unittest discover -s tests -p 'test_*.py'
 ```
 
-The suite checks package discovery metadata, complete upstream coverage, linked skill resources, native and compatibility manifests, the export ranker, redirects, and a representative internal link graph. Live provider checks depend on accounts, property access and data that the site owner supplies.
+The suite checks package discovery metadata, complete upstream coverage, linked skill resources, native and compatibility manifests, the export ranker, redirect behavior, an internal link graph, and staged HTML drift. Live provider checks depend on accounts, property access and data that the site owner supplies.
 
 ## Credits
 
 LeHari SEO is maintained by Haris Memić (LeHari). The 32 adapted workflows are based on [Ilias Ism’s seo-skills](https://github.com/Illyism/seo-skills). See the [MIT license](LICENSE) and [pinned upstream inventory](docs/upstream-inventory.json).
+
+The 1.1 update adapts relevant ideas from [Daniel Agrici’s Claude SEO](https://github.com/AgriciDaniel/claude-seo). The [comparison and source notes](docs/claude-seo-review.md) show which workflows and reviewer roles were added or consolidated.
 
 The offer and lead workflows apply general ideas from Alex Hormozi’s *$100M Offers* and *$100M Leads* in original SEO examples. [Official book and course information](https://www.acquisition.com/books)

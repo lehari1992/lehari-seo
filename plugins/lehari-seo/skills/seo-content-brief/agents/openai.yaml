@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evidence-led SEO content brief"
+  short_description: "Plan a page around intent and verified evidence"
+  default_prompt: "Use $seo-content-brief to review my project and deliver a brief with a page purpose, outline, source plan, and acceptance criteria."

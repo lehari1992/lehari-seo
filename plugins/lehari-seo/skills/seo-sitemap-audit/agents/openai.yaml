@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sitemap audit and generation"
+  short_description: "Reconcile sitemaps with canonical routes"
+  default_prompt: "Use $seo-sitemap-audit to review my project and deliver a coverage and mismatch report, or tested sitemap generator changes."

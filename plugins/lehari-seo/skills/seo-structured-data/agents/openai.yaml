@@ -1,0 +1,4 @@
+interface:
+  display_name: "Structured data audit"
+  short_description: "Check JSON-LD and search-feature eligibility"
+  default_prompt: "Use $seo-structured-data to review my project and deliver a schema findings table and verified patch or template recommendations."

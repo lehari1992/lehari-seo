@@ -5,7 +5,7 @@ description: "Turn AI visibility tracking results into a sourced report on promp
 
 # AI SEO Report
 
-Confirm project, engines, locales, and scan dates. Normalize denominator and distinguish citation, mention, placement, and share. Highlight stable opportunities and known gaps.
+Confirm project, engines, locales, and scan dates. Normalize denominator and distinguish citation, mention, placement, and share. Highlight stable opportunities and known gaps. State the specific prompt sample, test date, device or locale, and report source. Keep search index evidence, agent-access results, citation visibility, and business attribution separate. Use `seo-agent-readiness` only for evidence about browser usability and exposed tools.
 
 **Deliverable.** A dated visibility brief with prompt-level evidence.
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Site-wide SEO audit"
+  short_description: "Audit key pages across multiple SEO disciplines"
+  default_prompt: "Use $seo-site-audit to review my project and deliver a prioritized site audit with coverage, verified findings, and a validation plan."

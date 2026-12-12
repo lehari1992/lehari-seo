@@ -1,0 +1,4 @@
+interface:
+  display_name: "Programmatic SEO design"
+  short_description: "Test content templates and indexable routes"
+  default_prompt: "Use $seo-programmatic to review my project and deliver a dataset-to-template plan with a controlled pilot and measurable quality gates."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Search performance and Core Web Vitals"
+  short_description: "Trace field and lab performance bottlenecks"
+  default_prompt: "Use $seo-performance to review my project and deliver a measured performance diagnosis and a small verification plan."

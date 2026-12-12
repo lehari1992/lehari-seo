@@ -1,0 +1,4 @@
+interface:
+  display_name: "E-commerce and product search"
+  short_description: "Review variants, feeds, and collection URLs"
+  default_prompt: "Use $seo-commerce to review my project and deliver a product and collection audit with a validated set of fixes."

@@ -5,7 +5,7 @@ description: "Plan and produce blog artwork, OG covers, and evidence images; wir
 
 # Seo Blog Images
 
-Map visuals to slots and mark decorative art versus proof. Use an authorized image tool for original covers and a real screenshot or verified dataset for evidence. Verify alt text, dimensions, responsive loading and social metadata.
+Map visuals to slots and mark decorative art versus proof. Use an authorized image tool for original covers and a real screenshot or verified dataset for evidence. Verify alt text, dimensions, responsive loading and social metadata. Check the rendered responsive candidate and reserved space. Identify the LCP element from evidence before recommending image-priority changes. Verify the first visible image is discovered early and test the effect with `seo-performance`.
 
 **Deliverable.** A visual plan, optimized assets, and page diffs.
 

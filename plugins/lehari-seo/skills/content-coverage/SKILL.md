@@ -5,7 +5,7 @@ description: "Turn question or AI-prompt coverage gaps into a deduplicated edito
 
 # Content Coverage
 
-Cluster prompts by shared intent and validate existing URLs. Match proposed pages to sources and offer fit. Present the batch and sample evidence before generating multiple new pages.
+Cluster prompts by shared intent and validate existing URLs. Match proposed pages to sources and offer fit. Present the batch and sample evidence before generating multiple new pages. Once one page is selected, use `seo-content-brief` to define its purpose, proof and acceptance criteria.
 
 **Deliverable.** A mapped content plan and approval-ready brief.
 

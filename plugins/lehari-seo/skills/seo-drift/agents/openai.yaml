@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO regression and drift"
+  short_description: "Compare rendered signals across deployments"
+  default_prompt: "Use $seo-drift to review my project and deliver a comparable before-and-after evidence report with rollback checks."

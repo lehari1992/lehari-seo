@@ -1,0 +1,4 @@
+interface:
+  display_name: "Accessible browsing and AI tool readiness"
+  short_description: "Review accessible forms and agent actions"
+  default_prompt: "Use $seo-agent-readiness to review my project and deliver an evidence table for browsing, form, and experimental tool readiness."

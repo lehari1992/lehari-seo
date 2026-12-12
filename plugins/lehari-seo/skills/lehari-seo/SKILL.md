@@ -9,7 +9,13 @@ Identify the website, target market and language, authorized environments, busin
 
 | Goal | Start with |
 | --- | --- |
-| Diagnose a domain or page | `seo-roast` or `on-page` |
+| Audit multiple routes and templates | `seo-site-audit` |
+| Triage a severe site issue or check one page | `seo-roast` or `on-page` |
+| Check schema, sitemaps, or performance | `seo-structured-data`, `seo-sitemap-audit`, or `seo-performance` |
+| Audit product catalogs or local visibility | `seo-commerce` or `seo-local-search` |
+| Compare SEO signals after a deployment | `seo-drift` |
+| Review accessible or tool-enabled browsing | `seo-agent-readiness` |
+| Design templates or prepare one article | `seo-programmatic` or `seo-content-brief` |
 | Find demand from actual search data | `google-search-console`, `ahrefs-research`, or `dataforseo-serp` |
 | Decide which gaps justify a page | `content-coverage`, `customer-journey`, and `seo-offer-fit` |
 | Improve an existing page | `blog-refresher`, `seo-title-optimization`, `internal-linking`, or `proof-kb` |

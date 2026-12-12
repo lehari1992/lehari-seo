@@ -5,7 +5,7 @@ description: "Use supplied or authorized Ahrefs data to find competitor gaps, ve
 
 # Ahrefs Research
 
-Check property, market, dates, metric definitions and unit budget. Pick the relevant workflow, validate each candidate page manually, and separate vendor estimates from first-party data.
+Check property, market, dates, metric definitions and unit budget. Pick the relevant workflow, validate each candidate page manually, and separate vendor estimates from first-party data. Report referring-domain coverage, query date, patterns by source and target, and whether linked pages still resolve. Validate suspicious patterns against actual link context and corroborating data. Treat one authority or spam score as a triage hint.
 
 **Deliverable.** A competitor gap map, link shortlist, or content specs.
 
